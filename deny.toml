@@ -1,12 +1,23 @@
 [advisories]
+yanked = "deny"
 unmaintained = "all"
 unsound = "all"
 
 [licenses]
+include-dev = true
 allow = ["Apache-2.0", "BSD-3-Clause", "MIT", "Unicode-3.0"]
 
 [bans]
-multiple-versions = "warn"
+multiple-versions = "deny"
+multiple-versions-include-dev = true
+wildcards = "deny"
+
+[bans.build]
+executables = "deny"
+interpreted = "deny"
+include-dependencies = true
+include-workspace = true
+include-archives = true
 
 [sources]
 unknown-registry = "deny"
