@@ -1,9 +1,9 @@
 /target
+
+*.log
+
+*.ciso
+*.cso
 *.iso
 *.xiso
-*.cso
-*.ciso
-**/dist/**
-**/*.log
-result
 !/xdvdfs-cli/tests/fixtures/*.cso
